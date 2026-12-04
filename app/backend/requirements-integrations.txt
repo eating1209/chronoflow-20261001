@@ -1,0 +1,10 @@
+alibabacloud_cloudauth20190307==2.0.3
+alibabacloud-oss-sdk==0.1.1
+alibabacloud-tea-rpc==0.1.0
+alibabacloud-rpc-util==0.0.4
+alibabacloud-openplatform20191219==1.1.1
+alibabacloud-oss-util==0.0.6
+alibabacloud-tea-fileform==0.0.5
+alibabacloud-openapi-util==0.2.4
+alibabacloud-endpoint-util==0.0.4
+alibabacloud-tea-xml==0.0.3
